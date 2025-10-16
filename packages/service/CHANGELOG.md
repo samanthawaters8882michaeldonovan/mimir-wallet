@@ -1,5 +1,31 @@
 # Changelog
 
+## [3.0.0](https://github.com/samanthawaters8882michaeldonovan/mimir-wallet/compare/service-v2.32.0...service-v3.0.0) (2025-10-16)
+
+
+### ⚠ BREAKING CHANGES
+
+* implement omni-chain support with multi-network balances and transactions ([#198](https://github.com/samanthawaters8882michaeldonovan/mimir-wallet/issues/198))
+
+### Features
+
+* add bounty manager dapp support for paseo chain ([#181](https://github.com/samanthawaters8882michaeldonovan/mimir-wallet/issues/181)) ([fcd3730](https://github.com/samanthawaters8882michaeldonovan/mimir-wallet/commit/fcd373087c67bea12b28761e43a758f8985a6419))
+* Add cross-chain calldata display component ([#291](https://github.com/samanthawaters8882michaeldonovan/mimir-wallet/issues/291)) ([fb1f3d0](https://github.com/samanthawaters8882michaeldonovan/mimir-wallet/commit/fb1f3d0c31b21aa6af58932ebc345246988a3c41))
+* Add dry run API support for transaction simulation ([#207](https://github.com/samanthawaters8882michaeldonovan/mimir-wallet/issues/207)) ([cb06178](https://github.com/samanthawaters8882michaeldonovan/mimir-wallet/commit/cb06178e44f06bef14478fbaa0805127a6226422))
+* Add notification center feature ([#282](https://github.com/samanthawaters8882michaeldonovan/mimir-wallet/issues/282)) ([0c0afeb](https://github.com/samanthawaters8882michaeldonovan/mimir-wallet/commit/0c0afeb30177c65fac79bbc4c5554207b3d96e59))
+* Add proposer management for multisig members and enable propose transaction submission ([#171](https://github.com/samanthawaters8882michaeldonovan/mimir-wallet/issues/171)) ([477986a](https://github.com/samanthawaters8882michaeldonovan/mimir-wallet/commit/477986ad7ae9ae2646868e21f2203a5ec9f351da))
+* Add remote proxy support ([#236](https://github.com/samanthawaters8882michaeldonovan/mimir-wallet/issues/236)) ([d212919](https://github.com/samanthawaters8882michaeldonovan/mimir-wallet/commit/d2129199291c1859202d14c0fae039a8eb9bc3d4))
+* add transaction subscription functionality ([#213](https://github.com/samanthawaters8882michaeldonovan/mimir-wallet/issues/213)) ([34fd6cd](https://github.com/samanthawaters8882michaeldonovan/mimir-wallet/commit/34fd6cd2ebdb3021713aee17b040b496ad511325))
+* Add zkVerify testnet supported ([#251](https://github.com/samanthawaters8882michaeldonovan/mimir-wallet/issues/251)) ([dbc4ffb](https://github.com/samanthawaters8882michaeldonovan/mimir-wallet/commit/dbc4ffbe19e1967b2f410caded6300cc5ad234d9))
+* implement omni-chain support with multi-network balances and transactions ([#198](https://github.com/samanthawaters8882michaeldonovan/mimir-wallet/issues/198)) ([09d81d9](https://github.com/samanthawaters8882michaeldonovan/mimir-wallet/commit/09d81d902fa90399c5a478b2e34084c8be051bca))
+* Improve UI display and user experience ([#218](https://github.com/samanthawaters8882michaeldonovan/mimir-wallet/issues/218)) ([f2014bf](https://github.com/samanthawaters8882michaeldonovan/mimir-wallet/commit/f2014bfb4479637ae4acc6a4c784c1ed0cff6d03))
+* Optimize balance retrieval logic ([#311](https://github.com/samanthawaters8882michaeldonovan/mimir-wallet/issues/311)) ([269431f](https://github.com/samanthawaters8882michaeldonovan/mimir-wallet/commit/269431feb3c94c38ce50c6b90517c00dcb69e421))
+* remove assethub next westend network ([#232](https://github.com/samanthawaters8882michaeldonovan/mimir-wallet/issues/232)) ([47a9476](https://github.com/samanthawaters8882michaeldonovan/mimir-wallet/commit/47a9476076ea47d605bc7ae0bf98f255efd0da9c))
+* remove batch restore functionality ([#204](https://github.com/samanthawaters8882michaeldonovan/mimir-wallet/issues/204)) ([7283fd9](https://github.com/samanthawaters8882michaeldonovan/mimir-wallet/commit/7283fd9d6177419aaa09e2030dab00369211930f))
+* subscribe wallet accounts changed ([#176](https://github.com/samanthawaters8882michaeldonovan/mimir-wallet/issues/176)) ([ddbdde0](https://github.com/samanthawaters8882michaeldonovan/mimir-wallet/commit/ddbdde043a259a1a07418fc2b9e784bcd08282dc))
+* **ui:** enhance transaction components and improve user experience ([#261](https://github.com/samanthawaters8882michaeldonovan/mimir-wallet/issues/261)) ([d12bd87](https://github.com/samanthawaters8882michaeldonovan/mimir-wallet/commit/d12bd87d8fb25bed2ea7a45db03ff1f67f8c81fe))
+* **ui:** refactor create multisig UX with responsive design and step wizard ([#267](https://github.com/samanthawaters8882michaeldonovan/mimir-wallet/issues/267)) ([0b76d5c](https://github.com/samanthawaters8882michaeldonovan/mimir-wallet/commit/0b76d5c5fafc365d217043c8f0460b6b22bccfce))
+
 ## [2.32.0](https://github.com/mimir-labs/mimir-wallet/compare/service-v2.31.0...service-v2.32.0) (2025-10-14)
 
 
